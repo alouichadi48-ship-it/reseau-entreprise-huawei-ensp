@@ -1,6 +1,6 @@
 # Infrastructure réseau d'entreprise multisite sécurisée — Huawei eNSP
 
-**Projet d'intégration Système et Réseau (PI2)** · Licence L3 Réseaux et Systèmes Informatiques · ISET Radès · 2026–2027
+**Projet d'intégration Système et Réseau (PI2)** · Licence L3 Réseaux et Services Informatiques · ISET Radès · 2026–2027
 **Auteur :** Mohamed Chedi Aloui
 
 Maquette complète d'un réseau d'entreprise sur deux sites (siège et production), avec une ONG hébergée qui dispose de son propre accès Internet. L'environnement associe Huawei eNSP, deux VM Rocky Linux sous VMware et un **vrai PC Windows** raccordé à la simulation. Ce PC joue tour à tour le poste interne, l'internaute et l'employé nomade en VPN.
